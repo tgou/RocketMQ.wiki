@@ -14,7 +14,7 @@
 
 ### 性能对比
 * [Kafka单机写入TPS约在百万条/秒，消息大小10个字节](http://engineering.linkedin.com/kafka/benchmarking-apache-kafka-2-million-writes-second-three-cheap-machines)
-* RocketMQ单机写入TPS单实例约7万条/秒，单机部署3个Broker，可以跑到最高12条/秒，消息大小10个字节
+* RocketMQ单机写入TPS单实例约7万条/秒，单机部署3个Broker，可以跑到最高12万条/秒，消息大小10个字节
 
 > 总结：Kafka的TPS跑到单机百万，主要是由于Producer端将多个小消息合并，批量发向Broker。
 
@@ -44,7 +44,7 @@
 
 ### 严格的消息顺序
 * Kafka支持消息顺序，但是一台Broker宕机后，就会产生消息乱序
-* RocketMQ支持严格的消息顺序，在顺序消息场景下，一台Broker宕机后，发送消息会失败，但是不会宕机
+* RocketMQ支持严格的消息顺序，在顺序消息场景下，一台Broker宕机后，发送消息会失败，但是不会乱序
 
 > Mysql Binlog分发需要严格的消息顺序
 
@@ -94,6 +94,3 @@
 ### 成熟度
 * Kafka在日志领域也较成熟
 * RocketMQ在阿里集团内部有大量的应用在使用，每天都产生海量的消息，并且顺利支持了多次天猫双十一海量消息考验，是数据削峰填谷的利器。
-
-
-
