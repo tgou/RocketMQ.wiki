@@ -89,7 +89,7 @@
 
 ### 开源社区活跃度
 * Kafka社区更新较慢
-* RocketMQ的github社区有250个个人、公司用户登记了联系方式，QQ群超过1000人。
+* [RocketMQ的github社区有250个个人、公司用户登记了联系方式，QQ群超过1000人。](https://github.com/alibaba/RocketMQ/issues/1)
 
 ### 商业支持
 * Kafka原开发团队成立新公司，目前暂没有相关产品看到
