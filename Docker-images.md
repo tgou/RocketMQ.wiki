@@ -1,0 +1,1 @@
+Just for test now,details see [here](https://registry.hub.docker.com/u/vongosling/rocketmq/)
