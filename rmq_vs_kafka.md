@@ -123,4 +123,4 @@
 * [新浪微博](http://weibo.com/vintagewangxr)
 * vintage.wang@gmail.com
 * [加入RocketMQ开源群, 群号：5776652](http://url.cn/Knxm0o)
-* [感谢热心网友@王启军的建议，为本文提供了宝贵建议](http://blog.csdn.net/douliw/article/details/44179009)
+* [感谢热心网友@王启军为本文提供了宝贵建议](http://blog.csdn.net/douliw/article/details/44179009)
