@@ -42,4 +42,4 @@ http://stblog.baidu-tech.com/?p=851 另外4k的消息在完全随机访问情况
 ## 联系本文作者
 * [新浪微博](http://weibo.com/vintagewangxr)
 * vintage.wang@gmail.com
-* [加入RocketMQ开源群, 群号：5776652](http://url.cn/Knxm0o)
+* 加入RocketMQ开源群, 群号：364685175
